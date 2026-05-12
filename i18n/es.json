@@ -1,0 +1,250 @@
+{
+  "app": {
+    "title": "PetCare Veterinario"
+  },
+
+  "nav": {
+    "dashboard": "Dashboard",
+    "medicalAgenda": "Agenda Médica",
+    "patients": "Pacientes",
+    "monitoring": "Monitoreo IoT",
+    "inventoryBilling": "Inventario y Facturación",
+    "reports": "Reportes",
+    "settings": "Configuración"
+  },
+  "option": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "veterinaries": "Veterinarias",
+    "appointments": "Mis Citas",
+    "contacts": "Contacto",
+    "medical-history": "Historial Médico"
+  },
+  "auth": {
+    "logout": "Salir"
+  },
+
+  "settings": {
+    "title": "Configuración de la Clínica",
+
+    "breadcrumb": {
+      "system": "Sistema",
+      "configuration": "Configuración"
+    },
+
+    "owner": {
+      "title": "Información del Dueño",
+      "fullName": "Nombre completo",
+      "email": "Correo electrónico",
+      "avatarAlt": "Avatar del dueño",
+      "notFound": "No se encontró información del usuario. Por favor, inicia sesión nuevamente."
+    },
+
+    "clinic": {
+      "title": "Información General de la Clínica",
+      "logoAlt": "Logo de la clínica",
+      "name": "Nombre de la clínica",
+      "phone": "Teléfono",
+      "email": "Correo electrónico",
+      "address": "Dirección",
+      "schedule": "Horario de atención",
+      "specialties": "Especialidades (separar con comas)",
+      "taxRate": "Impuesto (%)",
+      "currency": "Moneda"
+    },
+
+    "currency": {
+      "pen": "PEN (Soles)",
+      "usd": "USD (Dólares)",
+      "eur": "EUR (Euros)"
+    }
+  },
+
+  "buttons": {
+    "saveChanges": "Guardar Cambios"
+  },
+  "dashboard": {
+    "welcome": {
+      "title": "Bienvenido de nuevo",
+      "subtitle": "Resumen clínico del día y acciones clave."
+    },
+
+    "stats": {
+      "todayAppointments": "Citas de Hoy",
+      "criticalAlerts": "Alertas Críticas",
+      "pendingTreatments": "Tratamientos Pendientes",
+      "activePatients": "Pacientes Activos"
+    },
+
+    "actions": {
+      "newAppointment": "Nueva Cita",
+      "newPatient": "Nuevo Paciente",
+      "refresh": "Actualizar",
+      "start": "Iniciar",
+      "attend": "Atender",
+      "view": "Ver"
+    },
+
+    "todayAppointments": {
+      "title": "Citas de Hoy"
+    },
+
+    "alerts": {
+      "title": "Alertas Activas",
+      "patient": "Paciente"
+    },
+
+    "treatments": {
+      "title": "Tratamientos Pendientes"
+    },
+
+    "table": {
+      "time": "Hora",
+      "pet": "Mascota",
+      "veterinarian": "Veterinario",
+      "status": "Estado",
+      "lastVisit": "Última Visita",
+      "diagnosis": "Diagnóstico"
+    },
+
+    "empty": {
+      "noAppointments": "No hay citas programadas para hoy.",
+      "noAlerts": "No hay alertas activas.",
+      "noTreatments": "No hay tratamientos pendientes."
+    }
+  },
+  "agenda": {
+    "title": "Agenda Médica",
+
+    "actions": {
+      "today": "Hoy",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "newAppointment": "Nueva Cita",
+      "confirm": "Confirmar"
+    },
+
+    "views": {
+      "day": "Día",
+      "week": "Semana",
+      "month": "Mes"
+    },
+
+    "filters": {
+      "allStatuses": "Todos los estados"
+    },
+
+    "empty": {
+      "noAppointments": "No hay citas para este día."
+    }
+  },
+
+  "status": {
+    "pending": "Pendiente",
+    "confirmed": "Confirmada",
+    "inProgress": "En curso",
+    "completed": "Completada",
+    "cancelled": "Cancelada"
+  },
+
+  "buttons": {
+    "edit": "Editar",
+    "delete": "Eliminar"
+  },
+  "patients": {
+    "title": "Pacientes",
+
+    "searchPlaceholder": "Buscar...",
+
+    "years": "años",
+
+    "owner": "Dueño",
+
+    "actions": {
+      "newPatient": "Nuevo Paciente",
+      "history": "Historial"
+    },
+
+    "empty": {
+      "noPatients": "No hay pacientes registrados."
+    }
+  },
+  "buttonsPA": {
+    "edit": "Editar"
+  },
+  "buttonsAGE": {
+    "edit": "Editar"
+  },
+
+  "monitoring": {
+    "title": "Monitoreo IoT",
+    "selectPatient": "Seleccionar paciente:",
+    "currentlyMonitoring": "Monitoreando:"
+  },
+  "thresholds": {
+    "title": "Configurar Umbrales IoT",
+    "patient": "Paciente",
+
+    "tabs": {
+      "temperature": "Temperatura",
+      "heartRate": "Frecuencia Cardíaca"
+    },
+
+    "labels": {
+      "minNormal": "Límite normal mínimo",
+      "maxNormal": "Límite normal máximo",
+      "minCritical": "Umbral crítico mínimo",
+      "maxCritical": "Umbral crítico máximo"
+    },
+
+    "infoMessage": "Las alertas se generarán cuando los valores superen los umbrales críticos."
+  },
+
+  "buttonsthr": {
+    "reset": "Restablecer",
+    "saveConfiguration": "Guardar Configuración"
+  },
+  "appointmentModal": {
+    "editTitle": "Editar Cita",
+
+    "newTitle": "Nueva Cita",
+
+    "labels": {
+      "patient": "Paciente",
+      "veterinarian": "Veterinario",
+      "date": "Fecha",
+      "time": "Hora",
+      "duration": "Duración (min)",
+      "reason": "Motivo",
+      "emergency": "¿Emergencia?",
+      "status": "Estado"
+    }
+  },
+
+  "appointmentStatus": {
+    "pending": "Pendiente",
+    "confirmed": "Confirmada",
+    "inProgress": "En curso",
+    "completed": "Completada",
+    "cancelled": "Cancelada"
+  },
+
+  "buttons": {
+    "cancel": "Cancelar",
+    "save": "Guardar"
+  },
+  "liveChart": {
+    "parameters": {
+      "temperature": "Temperatura (°C)",
+      "heartRate": "Frecuencia Cardíaca (bpm)"
+    }
+  },
+  "monitoringCHAT": {
+    "patient": "Patient",
+    "normal": "Normal",
+    "warning": "Warning",
+    "critical": "Critical",
+    "temperature": "Temperature",
+    "heart-rate": "Heart Rate"
+  }
+}
